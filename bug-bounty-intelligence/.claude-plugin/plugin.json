@@ -1,0 +1,20 @@
+{
+  "name": "bug-bounty-intelligence",
+  "version": "1.0.0",
+  "description": "Authorized web, API, mobile, and cloud security testing: hypothesis-driven vulnerability research (XSS, CSRF, SSRF, injection, IDOR/BOLA, auth/JWT, file security, business logic, race conditions, cache attacks), safe proof standards with own-account canaries, false-positive discipline, severity calibration (CVSS/program scales), and HackerOne/Bugcrowd-ready reporting.",
+  "author": {
+    "name": "Bug Bounty Intelligence"
+  },
+  "license": "MIT",
+  "keywords": [
+    "bug-bounty",
+    "penetration-testing",
+    "security-research",
+    "vulnerability",
+    "owasp",
+    "idor",
+    "ssrf",
+    "xss",
+    "api-security"
+  ]
+}
